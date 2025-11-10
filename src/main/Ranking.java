@@ -12,7 +12,7 @@ public class Ranking extends JFrame {
         setSize(420, 350);
         setLocationRelativeTo(null);
         setDefaultCloseOperation(DISPOSE_ON_CLOSE);
-        setIconImage(new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/tetris.png").getImage());
+        setIconImage(new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/tetris.png").getImage());
 
         // Painel com gradiente igual ao menu principal
         JPanel panel = new JPanel() {
@@ -105,9 +105,9 @@ public class Ranking extends JFrame {
     private void carregarRanking(DefaultTableModel model) {
         String sql = "SELECT nome, pontuacao, nivel FROM jogadores ORDER BY pontuacao DESC LIMIT 10";
 
-        ImageIcon primeiroIcon = new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/primeiro.png");
-        ImageIcon segundoIcon = new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/segundo.png");
-        ImageIcon terceiroIcon = new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/terceiro.png");
+        ImageIcon primeiroIcon = new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/primeiro.png");
+        ImageIcon segundoIcon = new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/segundo.png");
+        ImageIcon terceiroIcon = new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/terceiro.png");
 
         // Redimensionar as imagens
         primeiroIcon = new ImageIcon(primeiroIcon.getImage().getScaledInstance(36, 36, Image.SCALE_SMOOTH));

@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class Database {
 
-    private static final String URL = "jdbc:sqlite:C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/tetris.db";
+    private static final String URL = "jdbc:sqlite:C:/Users/Bruno/OneDrive/Documents/Tetris-master/tetris.db";
 
     public static Connection connect() {
         Connection conn = null;

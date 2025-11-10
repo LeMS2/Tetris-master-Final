@@ -14,7 +14,7 @@ public class LoginScreen extends JFrame {
 
     public LoginScreen() {
         setTitle("Login - Tetris");
-        setIconImage(new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/tetris.png").getImage());
+        setIconImage(new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/tetris.png").getImage());
         setSize(400, 300);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -160,7 +160,7 @@ public class LoginScreen extends JFrame {
 
     private Connection conectarBanco() {
         try {
-            String url = "jdbc:sqlite:C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/tetris.db";
+            String url = "jdbc:sqlite:C:/Users/Bruno/OneDrive/Documents/Tetris-master/tetris.db";
             return DriverManager.getConnection(url);
         } catch (SQLException e) {
             System.err.println("Erro ao conectar: " + e.getMessage());

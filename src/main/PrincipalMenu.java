@@ -16,7 +16,7 @@ public class PrincipalMenu extends JFrame {
         this.idadeJogador = idadeJogador;
 
         setTitle("Menu Principal - Tetris");
-        setIconImage(new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/tetris.png").getImage());
+        setIconImage(new ImageIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/tetris.png").getImage());
         setSize(400, 400);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -44,9 +44,9 @@ public class PrincipalMenu extends JFrame {
         titulo.setFont(new Font("Courier New", Font.BOLD, 18));
 
         // 🔹 Carregar e redimensionar ícones
-        ImageIcon jogarIcon = redimensionarIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/jogar.png");
-        ImageIcon rankingIcon = redimensionarIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/ranking.png");
-        ImageIcon sairIcon = redimensionarIcon("C:/Users/Bruno/OneDrive/Documents/Tetris2/Tetris-master/assets/sair.png");
+        ImageIcon jogarIcon = redimensionarIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/jogar.png");
+        ImageIcon rankingIcon = redimensionarIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/ranking.png");
+        ImageIcon sairIcon = redimensionarIcon("C:/Users/Bruno/OneDrive/Documents/Tetris-master/assets/sair.png");
 
         // 🔹 Criar botões com ícones
         JButton jogarBtn = criarBotao("Jogar", jogarIcon);
